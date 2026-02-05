@@ -24,17 +24,17 @@ for forecast in data["list"]:
 if will_rain:
     client = Client(account_sid, auth_token)
     message = client.messages.create(
-        from_="whatsapp:+14155238886",
+        from_="+17543252895",
         body="It's going to rain today🌧️. Don't forget your umbrella☂️!",
-        to="whatsapp:+919994170602",
+        to="+919994170602",
     )
 else:
     client = Client(account_sid, auth_token)
     message = client.messages.create(
-        from_="whatsapp:+14155238886",
-        body="It's a nice and sunny day️🌞.Don't forget your Sunscreen🧴!",
-        to="whatsapp:+919994170602",
-    )
+    body="It's a nice and sunny day️🌞.Don't forget your Sunscreen🧴!",
+    from_="+17543252895",
+    to="+919994170602",
+)
 
 print(message.status)
 
